@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "nexus_engine"
+version = "3.0.0"
+name = "Nexus Engine"
+tagline = "Rule-based selection and 3D generation of scientific charts from CSV files"
+maintainer = "Gjorgji Petrovski <author@example.org>"
+type = "add-on"
+
+tags = ["3D View", "Import-Export", "Scene"]
+
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Gjorgji Petrovski, Andrijana Bocevska"]
+
+[permissions]
+files = "Read the chosen CSV file and write run logs, reports and PNG figures next to it"
